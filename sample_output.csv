@@ -1,0 +1,3 @@
+org,score,top_repo,stars,has_actions,repo_count,recent_push_score,notes
+kubernetes,87,kubernetes/kubernetes,114000,true,30,75,high-visibility OSS; GitHub Actions detected on top repo; many active repos; strong recent push activity
+golang,72,golang/go,130000,true,30,60,high-visibility OSS; GitHub Actions detected on top repo; many active repos
